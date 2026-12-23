@@ -38,15 +38,15 @@
     "@earendil-works/pi-tui": "^1.5.0"
   },
   "devDependencies": {
-    "@alexgorbatchev/pi-test-isolation": "github:alexgorbatchev/pi-test-isolation#v1.0.0",
-    "@alexgorbatchev/typescript-ai-policy": "^14.0.3",
+    "@alexgorbatchev/pi-test-isolation": "github:alexgorbatchev/pi-test-isolation#21c151fce1a58da85ecdb1aafc87e14cdc672cb1",
+    "@alexgorbatchev/typescript-ai-policy": "github:alexgorbatchev/typescript-ai-policy#0e6996e1af004c626aca9e0d2d046ea5754aea63",
     "@earendil-works/pi-coding-agent": "1.5.0",
     "@earendil-works/pi-tui": "1.5.0",
     "@types/bun": "^1.4.4",
     "@types/node": "^26.6.6",
     "oxfmt": "^0.76.0",
     "oxlint": "^1.91.0",
-    "ts-unused": "5.0.2",
+    "ts-unused": "github:alexgorbatchev/ts-unused#014dbdaab477317559db126babf891a22e75daaf",
     "typescript": "7.1.0-beta"
   },
   "engines": {

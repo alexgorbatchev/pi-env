@@ -5,15 +5,15 @@
     "": {
       "name": "@alexgorbatchev/pi-skill-library",
       "devDependencies": {
-        "@alexgorbatchev/pi-test-isolation": "github:alexgorbatchev/pi-test-isolation#v1.0.0",
-        "@alexgorbatchev/typescript-ai-policy": "^14.0.3",
+        "@alexgorbatchev/pi-test-isolation": "github:alexgorbatchev/pi-test-isolation#21c151fce1a58da85ecdb1aafc87e14cdc672cb1",
+        "@alexgorbatchev/typescript-ai-policy": "github:alexgorbatchev/typescript-ai-policy#0e6996e1af004c626aca9e0d2d046ea5754aea63",
         "@earendil-works/pi-coding-agent": "1.5.0",
         "@earendil-works/pi-tui": "1.5.0",
         "@types/bun": "^1.4.4",
         "@types/node": "^26.6.6",
         "oxfmt": "^0.76.0",
         "oxlint": "^1.91.0",
-        "ts-unused": "5.0.2",
+        "ts-unused": "github:alexgorbatchev/ts-unused#014dbdaab477317559db126babf891a22e75daaf",
         "typescript": "7.1.0-beta",
       },
       "peerDependencies": {
@@ -25,7 +25,7 @@
   "packages": {
     "@alexgorbatchev/pi-test-isolation": ["@alexgorbatchev/pi-test-isolation@github:alexgorbatchev/pi-test-isolation#21c151f", { "dependencies": { "commander": "^15.0.0" }, "bin": { "pi-test-isolation": "src/cli.ts" } }, "alexgorbatchev-pi-test-isolation-21c151f", "sha512-dm85x0yxF/bJ1IjTL16dAlZzG1rtothUAFDxg3rmb/KWGH1RkHwf2YgLm2+sp2FpyFJf5YjC5w1ZSwwPIQkOGw=="],
 
-    "@alexgorbatchev/typescript-ai-policy": ["@alexgorbatchev/typescript-ai-policy@14.0.3", "", { "dependencies": { "commander": "^15.0.0", "minimatch": "^10.2.6", "package-manager-detector": "^1.9.0" }, "peerDependencies": { "@typescript/native": "^7.0.2", "oxfmt": ">=0.49.0 <1.0.0", "oxlint": "^1.64.0", "typescript": ">=6.0.2" }, "optionalPeers": ["@typescript/native", "typescript"], "bin": { "typescript-ai-policy": "dist/bin/typescript-ai-policy.js" } }, "sha512-F4ldkBuv2JG0I4u5SUigaC6FzLA8LyiapBmc5C25TPjzFeECTOyNFDF7NSHrN45i6AdIVnGRKfEdg6+FSne1Gw=="],
+    "@alexgorbatchev/typescript-ai-policy": ["@alexgorbatchev/typescript-ai-policy@github:alexgorbatchev/typescript-ai-policy#0e6996e", { "dependencies": { "commander": "^15.0.0", "minimatch": "^10.2.6", "package-manager-detector": "^1.9.0" }, "peerDependencies": { "@typescript/native": "^7.0.2", "oxfmt": ">=0.49.0 <1.0.0", "oxlint": "^1.64.0", "typescript": ">=6.0.2" }, "optionalPeers": ["@typescript/native", "typescript"], "bin": { "typescript-ai-policy": "./dist/bin/typescript-ai-policy.js" } }, "alexgorbatchev-typescript-ai-policy-0e6996e", "sha512-qR+3PGD75N+3VW7Zv/94UWlCBfA0IJ6ZvmtVoH/EXugSs1uqCEoI7alCDirS+oM+jgPxpZla7F2At9BG/D/YZg=="],
 
     "@anthropic-ai/sdk": ["@anthropic-ai/sdk@0.129.0", "", { "dependencies": { "json-schema-to-ts": "^3.1.1", "standardwebhooks": "^1.0.0" }, "peerDependencies": { "zod": "^3.25.0 || ^4.0.0" }, "optionalPeers": ["zod"], "bin": { "anthropic-ai-sdk": "bin/cli" } }, "sha512-MH7LB20kNpGLUpPTe2OG5XvL/KhX8HUO9XyBaFjgFk6TLS4Xjt0VPIuMKywe7POKKPslX+QxSlVok9e+8kG5Nw=="],
 
@@ -395,7 +395,7 @@
 
     "ts-algebra": ["ts-algebra@2.0.0", "", {}, "sha512-FPAhNPFMrkwz76P7cdjdmiShwMynZYN6SgOujD1urY4oNm80Ou9oMdmbR45LotcKOXoy7wSmHkRFE6Mxbrhefw=="],
 
-    "ts-unused": ["ts-unused@5.0.2", "", { "dependencies": { "typescript": "7.1.0-beta", "yargs": "18.2.0" }, "bin": { "ts-unused": "dist/cli.js" } }, "sha512-WAsSWr4FRBWb+cvUsFfEZ+ccZdFWUy3AN/O4o3vf0T29qU7kC69p6mAKPvL/Ju2UEohFpzyoai5q9OJ+0Uu59w=="],
+    "ts-unused": ["ts-unused@github:alexgorbatchev/ts-unused#014dbda", { "dependencies": { "typescript": "7.1.0-beta", "yargs": "18.2.0" }, "bin": { "ts-unused": "dist/cli.js" } }, "alexgorbatchev-ts-unused-014dbda", "sha512-Z8jaVCMh7uX1MsD9BEAwmIBKNV+IwjxWNpdwqerRe6ftKrSRxWNzVaJl4aUHaEw8rzQvma4HJvpYlIZPru3m+A=="],
 
     "tslib": ["tslib@2.8.1", "", {}, "sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w=="],
 

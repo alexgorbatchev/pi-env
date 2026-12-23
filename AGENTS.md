@@ -30,7 +30,7 @@ Pi extension that applies global and project environment settings to the current
 - For executable behavior changes, add or update meaningful behavioral tests.
 - Require at least 90% line and function coverage over non-test first-party source, including unexecuted files. `just test` enforces both metrics; its coverage preload imports every source module. Exclude tests and tool configuration, and exclude `scripts/` if introduced.
 - Keep `bunfig.toml` environment-file loading disabled and the shared package preload enabled. Direct `bun test` must fail outside an isolated run.
-- Consume `@alexgorbatchev/pi-test-isolation` from its pinned GitHub tag. Use its runner and guard directly; do not copy their implementation into this repository.
+- Consume `@alexgorbatchev/pi-test-isolation` from GitHub, pinned to a full commit SHA. Use its runner and guard directly; do not copy their implementation into this repository.
 - Tests remove their own files and restore environment changes. The supervisor owns the temporary home, caches, sessions, and child process group; it is an environment boundary, not a filesystem sandbox.
 - Keep disposable scratch in task-owned `.tmp/` children, retained records in `.state/`, and regenerable caches in `.cache/`. Never delete shared scratch by directory name.
 - After test changes, compare checkout scratch, system temporary files, and child processes before and after execution.
