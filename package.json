@@ -38,16 +38,16 @@
     "@earendil-works/pi-tui": "^1.5.0"
   },
   "devDependencies": {
-    "@alexgorbatchev/pi-test-isolation": "github:alexgorbatchev/pi-test-isolation#21c151fce1a58da85ecdb1aafc87e14cdc672cb1",
-    "@alexgorbatchev/typescript-ai-policy": "github:alexgorbatchev/typescript-ai-policy#0e6996e1af004c626aca9e0d2d046ea5754aea63",
-    "@earendil-works/pi-coding-agent": "1.5.0",
-    "@earendil-works/pi-tui": "1.5.0",
-    "@types/bun": "^1.4.4",
-    "@types/node": "^26.6.6",
-    "oxfmt": "^0.76.0",
-    "oxlint": "^1.91.0",
-    "ts-unused": "github:alexgorbatchev/ts-unused#014dbdaab477317559db126babf891a22e75daaf",
-    "typescript": "7.1.0-beta"
+    "@alexgorbatchev/pi-test-isolation": "github:alexgorbatchev/pi-test-isolation#f8113dc1d5f7a7070858832029ccacd068aacfdd",
+    "@alexgorbatchev/typescript-ai-policy": "github:alexgorbatchev/typescript-ai-policy#38c4b9138f57c0dcd3ebd7119cb38dc4d5c4e78c",
+    "@earendil-works/pi-coding-agent": "1.11.0",
+    "@earendil-works/pi-tui": "1.11.0",
+    "@types/bun": "~1.4.5",
+    "@types/node": "^26.6.12",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "ts-unused": "github:alexgorbatchev/ts-unused#a1a920fc1ba8cdc77656dc187b84445ca8e392fb",
+    "typescript": "7.1.2"
   },
   "engines": {
     "node": ">=22.19.0"
