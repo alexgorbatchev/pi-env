@@ -26,7 +26,7 @@ jobs:
       - name: Setup Bun
         uses: oven-sh/setup-bun@v2
         with:
-          bun-version: 1.4.0
+          bun-version: 1.5.0
 
       - name: Setup just
         uses: extractions/setup-just@v4
@@ -35,7 +35,7 @@ jobs:
         uses: actions/cache@v6
         with:
           path: ~/.bun/install/cache
-          key: ${{ runner.os }}-${{ runner.arch }}-bun-1.4.0-${{ hashFiles('bun.lock') }}
+          key: ${{ runner.os }}-${{ runner.arch }}-bun-1.5.0-${{ hashFiles('bun.lock') }}
 
       - name: Setup Node.js
         uses: actions/setup-node@v7
