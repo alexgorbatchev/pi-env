@@ -1,6 +1,6 @@
 ---
 created_on: 2026-11-05 11:23
-last_modified: 2026-11-05 11:23
+last_modified: 2026-12-26 18:25
 status: current
 ---
 
@@ -10,7 +10,7 @@ Pi extension that applies global and project environment settings to the current
 
 ## Commands
 
-- `just setup`: install locked development dependencies with Bun 1.4 or newer.
+- `just setup`: install locked development dependencies with Bun 1.5 or newer.
 - `just run`: start the installed Pi with the local extension; this uses the developer's real Pi settings.
 - `just check`: read-only formatting, lint, type, unused-code, and coverage checks.
 - `just test`: run all tests under the shared isolation supervisor.

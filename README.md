@@ -38,7 +38,7 @@ When Pi runs, these variables are displayed in the session output and assigned t
 
 ## Development
 
-Use Bun 1.4 or newer and `just`. The extension requires Pi 1.x (1.5 or newer) from the `@earendil-works` package scope and Node.js 22.19 or newer.
+Use Bun 1.5 or newer and `just`. The extension requires Pi 1.x (1.5 or newer) from the `@earendil-works` package scope and Node.js 22.19 or newer.
 
 ```sh
 just setup
